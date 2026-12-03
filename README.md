@@ -44,7 +44,7 @@ svc.registry.activate("production", bundle_id)
 
 response = svc.predict(Request("ana"))
 response.score, response.provenance.bundle_id, response.provenance.features
-replay(svc.db).ok   # recompute the whole serving log offline and compare exactly
+replay(svc.db).ok  # recompute the whole serving log offline and compare exactly
 ```
 
 CLI: `pinserve ingest|register|activate|predict|replay --db serving.db ...` (`pinserve --help`).
