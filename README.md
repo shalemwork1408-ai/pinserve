@@ -1,7 +1,5 @@
 # pinserve
 
-> Working name; the final name and licence have not been chosen yet.
-
 A small Python library and CLI for **request-level consistency in ML inference**. A prediction is
 computed by one pinned *bundle* (model + transform + feature contract), from point-in-time-correct
 features, and can be reproduced exactly offline.
@@ -63,5 +61,5 @@ CLI: `pinserve ingest|register|activate|predict|replay --db serving.db ...` (`pi
 See [docs/GUARANTEES.md](docs/GUARANTEES.md#what-this-does-not-guarantee). Notably: integer models
 only, no statistical drift detection, no HTTP server yet.
 
-## Contributing / licence
-Not yet decided; both will be added before the repository is published.
+## License
+MIT. See [LICENSE](LICENSE).

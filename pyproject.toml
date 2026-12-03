@@ -7,6 +7,8 @@ name = "pinserve"
 version = "0.1.0"
 description = "Request-level consistency for ML inference: pinned bundles, point-in-time features, exact replay."
 readme = "README.md"
+license = "MIT"
+license-files = ["LICENSE"]
 requires-python = ">=3.11"
 dependencies = []
 
